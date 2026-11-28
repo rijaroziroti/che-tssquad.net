@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /go/
+Disallow: /404.html
+Disallow: /404/
+
+Sitemap: https://cheatssquad.net/sitemap-index.xml

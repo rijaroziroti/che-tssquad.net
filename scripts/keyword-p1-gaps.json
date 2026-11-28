@@ -1,0 +1,57 @@
+{
+  "market": "global_english",
+  "updated": "2026-11-27",
+  "p1": [
+  {
+    "keyword": "squad radar hack",
+    "url": "/products/squad-hacks/lite/",
+    "intent": "commercial"
+  },
+  {
+    "keyword": "minimap esp squad",
+    "url": "/blog/esp/",
+    "intent": "informational"
+  },
+  {
+    "keyword": "squad triggerbot settings",
+    "url": "/blog/script/",
+    "intent": "informational"
+  },
+  {
+    "keyword": "squad dma cheats",
+    "url": "/products/squad-hacks/cloud-dma/",
+    "intent": "commercial"
+  },
+  {
+    "keyword": "cloud dma squad",
+    "url": "/products/squad-hacks/cloud-dma/",
+    "intent": "commercial"
+  }
+],
+  "p2": [
+  "aimbot vs esp vs wallhack"
+],
+  "added_on_site_2026_11_27": [
+  "squad weapon esp",
+  "squad deathbox esp",
+  "squad map hack",
+  "squad no recoil",
+  "best squad cheats 2026",
+  "squad skeleton esp",
+  "squad box esp",
+  "squad soft aim settings",
+  "javelin squad cheats",
+  "squad hack price",
+  "shield esp squad",
+  "health bar esp squad",
+  "undetected squad cheats",
+  "undetected squad hacks"
+],
+  "gsc_checklist": [
+    "Add property https://cheatssquad.net",
+    "Submit sitemap-index.xml",
+    "After 14 days, export top 50 queries",
+    "Compare queries to docs/seo-inventory.csv h1 column",
+    "Log mismatches in this file or a sheet"
+  ]
+}
